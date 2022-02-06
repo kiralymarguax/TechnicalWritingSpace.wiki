@@ -1,8 +1,10 @@
-**Overview**
+# Technical Writing Structure
+
+## Overview
 
 Here you can find a set of example pages. You can use them as guidance on how to organize your own documentation. Delete these explanations and text that is irrelevant.
 
-**Instructions**
+## Instructions
 
 Choose the project to document.
 * Define your target audience.
@@ -10,13 +12,17 @@ Choose the project to document.
 * Develop the software documentation and information deliverables (that is, your user assistance for the software product).
 * Publish the user assistance deliverables and collect users’ feedback.
 
+## Step-by-Step Guide
+
 **Templates**
 
 To make your work easier, there are several topic templates that represent the different information types you can use to write your software documentation. When writing your pages, make sure you keep the different types of information clearly separated. This means that you use:
-Information type	Description
-Concept	Use it to provide conceptual information, answering the question "What is this?"
-Task	Use it to provide instructional information, answering the question "How to do this?"
-Reference	Use it to provide additional information, such as a table with reference values, or additional information
+
+|Information type| Description|
+---|---
+|Concept|Use it to provide conceptual information, answering the question "What is this?"
+|Task|Use it to provide instructional information, answering the question "How to do this?"
+|Reference|Use it to provide additional information, such as a table with reference values, or additional information
 
 **Concept**
 
