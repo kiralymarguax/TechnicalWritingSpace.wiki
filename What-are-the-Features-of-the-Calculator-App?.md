@@ -16,6 +16,6 @@ Calculator app comes in different flavors, depending on your needs.
 * Basics
 ......etc 
 
-The link below holds more in depth explanation.
+_The link below holds more in depth explanation._
 
 [Features of a Calculator](http://www.hunter.cuny.edu/dolciani/repository/files/calculator-tutorial.pdf)
