@@ -1,4 +1,4 @@
-## Table of Content
+# Table of Content
 [Title](Title-of-my-Document)
 
 [Overview](Overview-of-my-Document)
