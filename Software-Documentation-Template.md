@@ -1,3 +1,12 @@
+## Table of Content
+[Title](Title-of-my-Document)
+
+[Overview](Overview-of-my-Document)
+
+[Instructions](Instructions-of-my-Document)
+
+[Step-by-Step Guide](Step-by-Step-Guide-Instructions-of-my-Document)
+
 # Technical Writing Structure
 
 ## Overview
@@ -66,3 +75,9 @@ In this section example on performing the steps to achieve the expected result.
 
 In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page.
 Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information.
+
+###Disclaimer
+
+This template structure is not mine, this is purely for practice.
+
+[Click here to learn more from the author](https://www.udemy.com/course/start-your-career-as-user-assistance-developer/learn/lecture/23479272#announcements/5919668/)
