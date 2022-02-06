@@ -81,3 +81,5 @@ Choose an appropriate heading for your reference information, then list it. Ofte
 This template structure is not mine, this is purely for practice.
 
 [Click here to learn more from the author](https://www.udemy.com/course/start-your-career-as-user-assistance-developer/learn/lecture/23479272#announcements/5919668/)
+
+This is an example of a structured writing in MS Word
