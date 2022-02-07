@@ -1,3 +1,7 @@
+![Tech ](https://www.wikihow.com/images/thumb/a/a5/Use-Simple-Words-in-Technical-Writing-Step-3-Version-6.jpg/v4-460px-Use-Simple-Words-in-Technical-Writing-Step-3-Version-6.jpg.webp)
+![Tech Writer](https://www.wikihow.com/images/thumb/f/f5/Master-Technical-Writing-Step-2.jpg/v4-460px-Master-Technical-Writing-Step-2.jpg.webp)
+
+
 # Table of Content
 [Title](Title-of-my-Document)
 
@@ -14,7 +18,6 @@
 Here you can find a set of example pages. You can use them as guidance on how to organize your own documentation. Delete these explanations and text that is irrelevant.
 
 ## Instructions
-
 Choose the project to document.
 * Define your target audience.
 * Define the deliverable you will create for your target audience.
@@ -83,3 +86,5 @@ This template structure is not mine, this is purely for practice.
 [Click here to learn more from the author](https://www.udemy.com/course/start-your-career-as-user-assistance-developer/learn/lecture/23479272#announcements/5919668/)
 
 This is an example of a structured writing in MS Word
+
+![Tech Writer](https://expresswriters.com/wp-content/uploads/2013/05/technical-writing.jpg)
