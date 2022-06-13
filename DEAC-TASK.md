@@ -91,7 +91,8 @@ Click on "Submit"
 
 7. Click "Create" at the bottom of the page
 
-<img width="420" alt="Screenshot 2022-06-12 at 16 00 11" src="https://user-images.githubusercontent.com/80200611/173258734-bc5b349a-67a8-41ec-9215-ed95c18fd3f2.png"> <img width="420" alt="Screenshot 2022-06-12 at 16 00 45" src="https://user-images.githubusercontent.com/80200611/173258739-59f5fdfa-5adf-4d1c-baf1-4728c25f7d4a.png">
+<img width="420" alt="Screenshot 2022-06-12 at 16 00 11" src="https://user-images.githubusercontent.com/80200611/173258734-bc5b349a-67a8-41ec-9215-ed95c18fd3f2.png"> 
+<img width="420" alt="Screenshot 2022-06-12 at 16 00 45" src="https://user-images.githubusercontent.com/80200611/173258739-59f5fdfa-5adf-4d1c-baf1-4728c25f7d4a.png">
 
 
 
