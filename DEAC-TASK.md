@@ -11,18 +11,18 @@
 [Step-by-Step Deployment Process](Step-by-Step-Deployment-Process]-Instructions-of-my-Document)
 
 ## Overview
-In this article, we will learn step-by-step how to deploy a virtual machine.
+In this article, we will learn how to deploy a virtual machine step-by-step.
 
 After completing the step-by-step process provided in this documentation, you will gain to easily deploy and use your first virtual machine using the Azure Portal.
 
 ## Learning Objectives
 Successfully deploy a virtual machine following the step-by-step process provided by achieving the following learning objectives:
-* Set up and account to begin the process of deploying your Virtual Machine.
+* Set up an account to begin the process of deploying your Virtual Machine.
 * Use the Azure Portal to deploy a virtual machine.
 
 ## Prerequisites
 1. Have a working electronic device eg. laptop or desktop.
-2. Be connected to an internet.
+2. Be connected to the internet.
 3. Sign in or Create an account.
 <img width="338" alt="Screenshot 2022-06-12 at 15 30 32" src="https://user-images.githubusercontent.com/80200611/173252980-fb06591b-0b4f-4a9f-84c5-0f403b842141.png">
 
@@ -36,7 +36,7 @@ Successfully deploy a virtual machine following the step-by-step process provide
 <img width="450" alt="Screenshot 2022-06-12 at 23 28 04" src="https://user-images.githubusercontent.com/80200611/173254374-ce95df58-b796-494c-854d-a99a090de4b1.png">
 <img width="412" alt="Screenshot 2022-06-13 at 00 11 05" src="https://user-images.githubusercontent.com/80200611/173255695-5aeb47ae-7cc7-41a0-8a97-9152323a19ec.png">
 
-Click on Submit
+Click on "Submit"
 
 <img width="450" alt="Screenshot 2022-06-13 at 00 04 23" src="https://user-images.githubusercontent.com/80200611/173257669-dc925e83-18c1-4959-9090-da040f9de9dc.png">
 
@@ -73,17 +73,17 @@ Click on Submit
 
 * Size: Leave the Default (Standard DS1_v2)
 
-* Username: WhatNameYouchose
+* Username: chooseusername
 
-* Password: Password!
+* Password: createPassword!
 
-* Confirm password: Password!
+* Confirm password: createPassword!
 
 * Public inbound ports: Leave as default, It should enable Remote Desktop access to your system.
 
 * Licensing: Leave "unticked"
 
-5. Select Review + Create at the bottom of the page
+5. Select "Review + Create" at the bottom of the page
 
 6. You should see "Validation passed" 
 
