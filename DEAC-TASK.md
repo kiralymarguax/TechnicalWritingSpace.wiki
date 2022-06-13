@@ -38,6 +38,7 @@ Define the "identity verification" fields
 <img width="380" alt="Screenshot 2022-06-13 at 00 11 05" src="https://user-images.githubusercontent.com/80200611/173255695-5aeb47ae-7cc7-41a0-8a97-9152323a19ec.png">
 
 Click on "Submit"
+
 <img width="420" alt="Screenshot 2022-06-13 at 00 04 23" src="https://user-images.githubusercontent.com/80200611/173257669-dc925e83-18c1-4959-9090-da040f9de9dc.png">
 
 
