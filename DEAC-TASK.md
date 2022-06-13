@@ -30,7 +30,7 @@ Successfully deploy a virtual machine following the step-by-step process provide
 
 ### Setting up your account/profile
 
-<img width="450" alt="Screenshot 2022-06-12 at 22 55 08" src="https://user-images.githubusercontent.com/80200611/173255247-c3555a04-5ebc-4105-af19-1da0cd2f3ad7.png">  <img width="226" alt="Screenshot 2022-06-12 at 22 58 44" src="https://user-images.githubusercontent.com/80200611/173253773-23d14478-f713-4dc7-803d-6f4580f3788a.png"> 
+<img width="440" alt="Screenshot 2022-06-12 at 22 55 08" src="https://user-images.githubusercontent.com/80200611/173255247-c3555a04-5ebc-4105-af19-1da0cd2f3ad7.png"> <img width="226" alt="Screenshot 2022-06-12 at 22 58 44" src="https://user-images.githubusercontent.com/80200611/173253773-23d14478-f713-4dc7-803d-6f4580f3788a.png"> 
 <img width="328" alt="Screenshot 2022-06-12 at 23 15 11" src="https://user-images.githubusercontent.com/80200611/173253884-6a058ecf-fac1-41e6-a60f-13277e6d1c67.png">
  
 Define the "identity verification" fields
