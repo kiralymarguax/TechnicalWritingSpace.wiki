@@ -13,7 +13,7 @@
 ## Overview
 In this article, we will learn how to deploy a virtual machine step-by-step.
 
-After completing the step-by-step process provided in this documentation, you will gain to easily deploy and use your first virtual machine using the Azure Portal.
+An Azure virtual machine is an on-demand, scalable computer resource that is available in Azure. Virtual machines are generally used to host applications when the customer requires more control over the computing environment than what is offered by other computing resources
 
 ## Learning Objectives
 Successfully deploy a virtual machine following the step-by-step process provided by achieving the following learning objectives:
