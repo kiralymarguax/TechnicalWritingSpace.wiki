@@ -54,8 +54,8 @@ Click on "Submit"
 <img width="450" alt="Screenshot 2022-06-13 at 00 43 15" src="https://user-images.githubusercontent.com/80200611/173257734-4a0377d6-acd2-41b0-9f39-beaf4f222bb5.png">
 
 4. Click on the "Basics tab", to start configuring the settings:
-<img width="440" alt="Screenshot 2022-06-13 at 02 01 10" src="https://user-images.githubusercontent.com/80200611/173258965-f242024f-8dce-4b98-b76b-b10e3d81c280.png">
-<img width="480" alt="Screenshot 2022-06-13 at 01 56 52" src="https://user-images.githubusercontent.com/80200611/173258897-db750453-cf5b-4252-ba32-ddf6fcf99065.png">
+<img width="430" alt="Screenshot 2022-06-13 at 02 01 10" src="https://user-images.githubusercontent.com/80200611/173258965-f242024f-8dce-4b98-b76b-b10e3d81c280.png">
+<img width="440" alt="Screenshot 2022-06-13 at 01 56 52" src="https://user-images.githubusercontent.com/80200611/173258897-db750453-cf5b-4252-ba32-ddf6fcf99065.png">
 
 
 * Subscription: Leave the default subscription
